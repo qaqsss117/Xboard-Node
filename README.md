@@ -1,18 +1,18 @@
 # xboard-node
 
-Node backend for [Xboard](https://github.com/cedar2025/Xboard). Supports `sing-box` / `xray-core` dual kernels.
+[Xboard](https://github.com/qaqsss117/Xboard) 的 Node 后端。支持 `sing-box` / `xray-core` 双内核。
 
-> **Disclaimer**: This project is for educational and learning purposes only.
+> **免责声明**：本项目仅用于教育与学习目的。
 
-## Features
+## 功能特性
 
-- Protocols: V2Ray family, Trojan, Shadowsocks, Hysteria2, TUIC, AnyTLS
-- Sync: WebSocket push + REST polling dual channel
-- User controls: speed limit, device limit, alive-IP tracking, hot update
-- Deploy modes: node mode, machine mode, standalone mode
-- Multi-instance: single process binding multiple panels / nodes
+- 协议：V2Ray 系列、Trojan、Shadowsocks、Hysteria2、TUIC、AnyTLS
+- 同步：WebSocket 推送 + REST 轮询双通道
+- 用户控制：限速、设备数限制、存活 IP 追踪、热更新
+- 部署模式：节点模式、机器模式、独立模式
+- 多实例：单个进程可绑定多个面板 / 节点
 
-## Install
+## 安装
 
 ### Docker
 
@@ -27,44 +27,44 @@ docker run -d --restart=always --network=host \
 ```bash
 git clone -b compose --depth 1 https://github.com/cedar2025/xboard-node.git
 cd xboard-node
-vim config/config.yml   # set panel.url / token / node_id
+vim config/config.yml   # 设置 panel.url / token / node_id
 docker compose up -d
 ```
 
-### Installer (Linux systemd)
+### 安装脚本（Linux systemd）
 
 ```bash
-# Node mode
+# 节点模式
 curl -fsSL https://raw.githubusercontent.com/cedar2025/xboard-node/dev/install.sh | \
   sudo bash -s -- --mode node --panel https://panel.example.com --token TOKEN --node-id 1
 
-# Machine mode
+# 机器模式
 curl -fsSL https://raw.githubusercontent.com/cedar2025/xboard-node/dev/install.sh | \
   sudo bash -s -- --mode machine --panel https://panel.example.com --token TOKEN --machine-id 1
 
 ## xbctl
 
-Run `xbctl` after installation for help. Common commands:
+安装完成后运行 `xbctl` 查看帮助。常用命令：
 
 ```bash
-xbctl list                          # list all instances
-xbctl status                        # running status
+xbctl list                          # 列出所有实例
+xbctl status                        # 运行状态
 xbctl bind add-node --panel URL --token TOKEN --node-id 1
 xbctl bind add-machine --panel URL --token TOKEN --machine-id 1
 xbctl bind remove-node --panel URL --node-id 1
 xbctl service restart
 ```
 
-## Configuration
+## 配置
 
-Legacy single-panel config is fully compatible. Appending bindings auto-migrates to `instances` format. See `config.yml.example`.
+旧版单面板配置完全兼容。追加绑定后会自动迁移为 `instances` 格式。参见 `config.yml.example`。
 
-## Extensions
+## 扩展
 
-- Custom routes: [docs-custom-routes.md](docs-custom-routes.md)
-- Custom outbounds: [docs-custom-outbounds.md](docs-custom-outbounds.md)
-- DNS providers (ACME DNS-01): [docs-dns-providers.md](docs-dns-providers.md)
+- 自定义路由：[docs-custom-routes.md](docs-custom-routes.md)
+- 自定义出站：[docs-custom-outbounds.md](docs-custom-outbounds.md)
+- DNS 服务商（ACME DNS-01）：[docs-dns-providers.md](docs-dns-providers.md)
 
-## License
+## 许可证
 
-MPL-2.0.
+MPL-2.0。

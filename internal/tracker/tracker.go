@@ -8,7 +8,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/cedar2025/xboard-node/internal/nlog"
+	"github.com/qaqsss117/xboard-node/internal/nlog"
 )
 
 // defaultAliveResendAfter bounds how long FlushAliveIPs may suppress an

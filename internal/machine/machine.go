@@ -9,13 +9,13 @@ import (
 	"sync"
 	"time"
 
-	"github.com/cedar2025/xboard-node/internal/config"
-	"github.com/cedar2025/xboard-node/internal/controlplane"
-	"github.com/cedar2025/xboard-node/internal/model"
-	"github.com/cedar2025/xboard-node/internal/monitor"
-	"github.com/cedar2025/xboard-node/internal/nlog"
-	"github.com/cedar2025/xboard-node/internal/panel"
-	"github.com/cedar2025/xboard-node/internal/service"
+	"github.com/qaqsss117/xboard-node/internal/config"
+	"github.com/qaqsss117/xboard-node/internal/controlplane"
+	"github.com/qaqsss117/xboard-node/internal/model"
+	"github.com/qaqsss117/xboard-node/internal/monitor"
+	"github.com/qaqsss117/xboard-node/internal/nlog"
+	"github.com/qaqsss117/xboard-node/internal/panel"
+	"github.com/qaqsss117/xboard-node/internal/service"
 )
 
 // nodeHandle tracks a running node service.

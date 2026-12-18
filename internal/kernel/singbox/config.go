@@ -8,10 +8,10 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/cedar2025/xboard-node/internal/config"
-	"github.com/cedar2025/xboard-node/internal/kernel"
-	"github.com/cedar2025/xboard-node/internal/model"
-	"github.com/cedar2025/xboard-node/internal/nlog"
+	"github.com/qaqsss117/xboard-node/internal/config"
+	"github.com/qaqsss117/xboard-node/internal/kernel"
+	"github.com/qaqsss117/xboard-node/internal/model"
+	"github.com/qaqsss117/xboard-node/internal/nlog"
 	"github.com/go-viper/mapstructure/v2"
 )
 

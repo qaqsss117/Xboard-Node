@@ -5,10 +5,10 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/cedar2025/xboard-node/internal/config"
-	"github.com/cedar2025/xboard-node/internal/kernel"
-	"github.com/cedar2025/xboard-node/internal/model"
-	"github.com/cedar2025/xboard-node/internal/panel"
+	"github.com/qaqsss117/xboard-node/internal/config"
+	"github.com/qaqsss117/xboard-node/internal/kernel"
+	"github.com/qaqsss117/xboard-node/internal/model"
+	"github.com/qaqsss117/xboard-node/internal/panel"
 )
 
 var testUsersPanel = []panel.User{
